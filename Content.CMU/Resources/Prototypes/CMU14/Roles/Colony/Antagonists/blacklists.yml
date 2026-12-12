@@ -232,8 +232,12 @@
     - AU14JobCivilianCMBMarshal
     - AU14JobCivilianCMBDeputy
     - AU14JobCivilianCMBDetective
+    - AU14JobCivilianCWPSRanger
+    - AU14JobCivilianCWPSMarshal
     - AU14JobCivilianNSPAInspector
     - AU14JobCivilianNSPAConstable
+    - AU14JobCivilianColonySecurityOfficer
+    - AU14JobCivilianColonySecurityLeader
     - AU14JobCivilianAmbassadorCCA
     - AU14JobCivilianAmbassadorICSC
     - AU14JobCivilianAmbassadorTWE
